@@ -1,10 +1,10 @@
 # Jan Michek 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/jan-michek-web3)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/janmichek)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jan@janmichek.cz)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/jan_michek)
 
-**Senior Full-Stack Developer** | 14 years total · 5+ years Web3 | Prague, CZ
+**Senior Software Engineer** | 14 years total · 5+ years Web3 | Prague, CZ
 
 ---
 
