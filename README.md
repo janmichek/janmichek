@@ -10,7 +10,11 @@
 
 ## 💼 About Me
 
-Senior full stack engineer with 14 years of experience building product interfaces and the systems behind them. I led the frontend of aescan.io, an open-source blockchain explorer with 10K monthly visitors, and built the frontend for PWN's NFT lending platform. I work in TypeScript with Vue/Nuxt and React/Next, and I am comfortable in Node.js, GraphQL, and REST when the product needs API work.
+I have spent 14 years building frontends, mostly on products where the interface has to explain something complicated. 
+
+I led the frontend of aescan.io, an open-source blockchain explorer that grew to 10K monthly visitors, and built the UI for PWN's NFT lending platform. At Keboola I redesigned the core ETL interface and turned it into a 50+ component Storybook system; at LiveSystems I built a dynamic UI layer for equipment maintenance planning. 
+
+I work in TypeScript with React and Next, and I care about product vision, rendering performance, and tests that catch real regressions. I have also worked with Node.js, GraphQL, and REST when the frontend needed more than a mock API. 
 
 - 🚀 **Led development of [aescan.io](https://aescan.io)** — open-source blockchain explorer with 10K+ monthly visitors
 - 🎵 **Polkadot Hackathon Winner** — Built [MeloDot](https://melodot.vercel.app/), a decentralized music discovery & donation dApp
